@@ -17,14 +17,28 @@ export default function ContactSection() {
     navigator.clipboard.writeText(EMAIL).then(() => showToast("Email copied! ✓"));
   };
 
-  const handleSubmit = (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
     setSending(true);
-    setTimeout(() => {
+
+    try {
+      const res = await fetch("https://formspree.io/f/xbdbknaa", {
+        method: "POST",
+        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify(form),
+      });
+
+      if (res.ok) {
+        setSubmitted(true);
+        setForm({ name: "", email: "", message: "" });
+      } else {
+        showToast("Something went wrong. Try emailing me directly.");
+      }
+    } catch {
+      showToast("Something went wrong. Try emailing me directly.");
+    } finally {
       setSending(false);
-      setSubmitted(true);
-      setForm({ name: "", email: "", message: "" });
-    }, 1200);
+    }
   };
 
   const socials = [
