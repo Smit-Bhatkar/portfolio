@@ -5,7 +5,34 @@ import ScrollReveal from "./ScrollReveal";
 const timelineItems = [
   {
     type: "work",
-    icon: "🟣",
+    icon: "💼",
+    period: "June 2026 (1 month)",
+    title: "Full Stack Development Intern",
+    org: "Enthral.ai (Enthralltech Private Limited)",
+    points: [
+      "Built \"Job Tracker,\" a full CRUD job application tracking system using Angular, ASP.NET Core, C#, and MongoDB.",
+      "Worked within Enthral's enterprise microservices codebase, refactoring the Gadget.API and Report.API services as part of a 4-person team.",
+      "Generalized hardcoded, client-specific logic into reusable, configuration-driven implementations.",
+      "Gained hands-on experience with authentication and authorization, version control, debugging, and performance optimization in a production environment.",
+    ],
+    side: "left",
+  },
+  {
+    type: "work",
+    icon: "⭐",
+    period: "June 29–30, 2026 (Exhibition till July 3, 2026)",
+    title: "Nodal Officer - B2B and B2G Committee",
+    org: "Vibrant Gujarat Regional Conference, hosted at GSFC University",
+    points: [
+      "Served as Nodal Officer for the Business-to-Business (B2B) and Business-to-Government (B2G) Committee.",
+      "Coordinated interactions between industry delegates, government representatives, and institutional stakeholders.",
+      "Acted as the primary point of contact for the committee across the conference and multi-day exhibition.",
+    ],
+    side: "right",
+  },
+  {
+    type: "work",
+    icon: "�🟣",
     period: "Dec 2024 – Jan 2025",
     title: "MERN Stack Developer Intern",
     org: "Softnexis Technology",

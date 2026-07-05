@@ -128,14 +128,15 @@ export default function AboutSection() {
                 fontSize: "0.975rem",
               }}
             >
-              I&apos;m Smit — a developer and AI enthusiast from Vapi, Gujarat.
-              I specialize in building full-stack web apps and AI-powered
-              systems, from RAG chatbots to real-time computer vision pipelines.
-              I interned as a MERN Stack Developer at{" "}
-              <span style={{ color: "var(--text)" }}>Softnexis Technology</span>
-              , where I shipped production-grade systems used in real inventory
-              workflows. Currently exploring LLMs, MLOps, and TypeScript —
-              always building.
+              I&apos;m Smit - a developer and AI enthusiast from Vapi, Gujarat. I
+              specialize in building full-stack web apps and AI-powered systems,
+              from RAG chatbots to real-time computer vision pipelines. I&apos;ve
+              interned as a MERN Stack Developer at{" "}
+              <span style={{ color: "var(--text)" }}>Softnexis Technology</span>{" "}
+              and as a Full Stack Development Intern at{" "}
+              <span style={{ color: "var(--text)" }}>Enthral.ai</span>, where I
+              shipped production-grade systems used in real enterprise workflows.
+              Currently exploring LLMs, MLOps, and TypeScript - always building.
             </p>
           </ScrollReveal>
 
@@ -191,9 +192,9 @@ export default function AboutSection() {
               }}
             >
               {[
-                { value: 5, suffix: "+", label: "Projects Built" },
+                { value: 7, suffix: "+", label: "Projects Built" },
                 { value: 5, suffix: "", label: "Certifications" },
-                { value: 1, suffix: "", label: "Internship" },
+                { value: 3, suffix: "", label: "Internship" },
                 { value: 27, suffix: "", label: "Batch Grad" },
               ].map((stat, i) => (
                 <div key={i} style={{ textAlign: "center" }}>

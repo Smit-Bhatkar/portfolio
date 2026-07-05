@@ -14,10 +14,25 @@ const projects = [
     longDesc:
       "Uses OCR and image recognition to scan book spines, extract metadata, and cross-reference against a Supabase database to flag misplaced books in real time.",
     stack: ["JavaScript", "React.js", "Tailwind CSS", "Supabase"],
-    status: "dev",
-    statusLabel: "🔄 In Development",
+    status: "live",
+    statusLabel: "✅ Completed",
     gradient: "linear-gradient(135deg, #7B2FFF, #4F46E5)",
     github: "https://github.com/Smit-Bhatkar",
+    live: null,
+  },
+  {
+    id: "job-tracker",
+    icon: "💼",
+    title: "Job Tracker",
+    description:
+      "A full-stack job application tracker that lets users manage applications through pipeline stages (Wishlist, Applied, Interview, Offer, Rejected). Built as part of a Full Stack Development internship at Enthral.ai.",
+    longDesc:
+      "Full CRUD workflow tracking with Angular frontend, ASP.NET Core backend, MongoDB persistence, and TypeScript-driven data flow for managing application status across stages.",
+    stack: ["Angular", "ASP.NET Core", "C#", "MongoDB", "TypeScript"],
+    status: "live",
+    statusLabel: "✅ Completed",
+    gradient: "linear-gradient(135deg, #0EA5E9, #2563EB)",
+    github: "https://github.com/Smit-Bhatkar/Job_Tracker",
     live: null,
   },
   {
