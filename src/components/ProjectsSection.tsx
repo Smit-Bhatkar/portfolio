@@ -6,11 +6,41 @@ import { GitFork, ExternalLink } from "lucide-react";
 
 const projects = [
   {
+    id: "echo-voice-assistant",
+    icon: "🎙️",
+    title: "Echo – Offline AI Voice Assistant",
+    description:
+      "An offline desktop voice assistant with a local LLM, voice conversations, app launching, and browser and YouTube automation.",
+    longDesc:
+      "Built with local speech recognition, Silero VAD, Ollama, and Piper TTS to keep voice interactions responsive and private.",
+    stack: ["Python", "Ollama", "Faster-Whisper", "Piper TTS", "Silero VAD", "Playwright"],
+    status: "live",
+    statusLabel: "✅ Completed",
+    gradient: "linear-gradient(135deg, #F97316, #EA580C)",
+    github: "https://github.com/Smit-Bhatkar",
+    live: null,
+  },
+  {
+    id: "text-to-sql-agent",
+    icon: "🧠",
+    title: "AI-Powered Text-to-SQL Agent",
+    description:
+      "Converts natural-language questions into SQLite queries, self-corrects errors, and visualizes results with Groq, Gradio, and Plotly.",
+    longDesc:
+      "An interactive data-querying agent that uses LLM tool calling to generate, execute, and repair SQL against a live SQLite database.",
+    stack: ["Python", "GenAI", "SQL", "Gradio", "Groq", "Plotly"],
+    status: "live",
+    statusLabel: "✅ Completed",
+    gradient: "linear-gradient(135deg, #10B981, #059669)",
+    github: "https://github.com/Smit-Bhatkar",
+    live: null,
+  },
+  {
     id: "smart-library",
     icon: "🔖",
     title: "Smart Library Shelf Management",
     description:
-      "An AI-powered web app that identifies books from camera/gallery images and maps them to their correct library shelf — built as a minor academic project.",
+      "Identifies books from images and maps them to library shelves using OCR, image recognition, and Supabase.",
     longDesc:
       "Uses OCR and image recognition to scan book spines, extract metadata, and cross-reference against a Supabase database to flag misplaced books in real time.",
     stack: ["JavaScript", "React.js", "Tailwind CSS", "Supabase"],
@@ -25,7 +55,7 @@ const projects = [
     icon: "💼",
     title: "Job Tracker",
     description:
-      "A full-stack job application tracker that lets users manage applications through pipeline stages (Wishlist, Applied, Interview, Offer, Rejected). Built as part of a Full Stack Development internship at Enthral.ai.",
+      "Tracks job applications across pipeline stages with an Angular frontend, ASP.NET Core backend, and MongoDB.",
     longDesc:
       "Full CRUD workflow tracking with Angular frontend, ASP.NET Core backend, MongoDB persistence, and TypeScript-driven data flow for managing application status across stages.",
     stack: ["Angular", "ASP.NET Core", "C#", "MongoDB", "TypeScript"],
@@ -40,7 +70,7 @@ const projects = [
     icon: "🤟",
     title: "Sign Language to Speech Translator",
     description:
-      "A real-time gesture recognition pipeline that translates sign language to speech using a custom-trained LSTM network with 95% accuracy.",
+      "Translates sign-language gestures into speech using MediaPipe, a custom LSTM, and text-to-speech.",
     longDesc:
       "Built end-to-end: MediaPipe for hand landmark extraction → LSTM for gesture classification → pyttsx3 for text-to-speech synthesis. Research paper currently in progress.",
     stack: ["Python", "TensorFlow/Keras", "OpenCV", "MediaPipe", "pyttsx3"],
@@ -55,7 +85,7 @@ const projects = [
     icon: "🤖",
     title: "AI-Powered PDF RAG Chatbot",
     description:
-      "Upload any PDF and chat with it. Powered by Llama-3 70B via Groq API, HuggingFace embeddings, and ChromaDB — deployed live on Vercel.",
+      "Chats with uploaded PDFs using a Groq-powered retrieval-augmented generation pipeline, deployed on Vercel.",
     longDesc:
       "Full RAG pipeline: PDF parsing → chunking → BM25 retrieval → Groq LLM inference. FastAPI backend, static HTML/JS frontend, fully serverless on Vercel.",
     stack: ["Python", "LangChain", "ChromaDB", "Groq API", "HuggingFace"],
@@ -64,21 +94,6 @@ const projects = [
     gradient: "linear-gradient(135deg, #7B2FFF, #EC4899)",
     github: "https://github.com/Smit-Bhatkar",
     live: "https://pdf-rag-chatbot-rouge.vercel.app/",
-  },
-  {
-    id: "event-management",
-    icon: "🎓",
-    title: "College Event Management System",
-    description:
-      "Full-stack platform with auth, event registration (solo/team), pass purchase & verification, and admin notifications.",
-    longDesc:
-      "JWT-secured authentication, role-based access control for admins, real-time event registration with capacity management, and email notification hooks.",
-    stack: ["React.js", "Node.js", "Express.js", "MongoDB"],
-    status: "live",
-    statusLabel: "✅ Completed",
-    gradient: "linear-gradient(135deg, #F97316, #DC2626)",
-    github: "https://github.com/Smit-Bhatkar",
-    live: null,
   },
 ];
 
@@ -104,7 +119,7 @@ export default function ProjectsSection() {
       <div style={{ maxWidth: "1200px", margin: "0 auto" }}>
         {/* Header */}
         <ScrollReveal>
-          <p className="section-label">// projects</p>
+          <p className="section-label">{"// projects"}</p>
         </ScrollReveal>
         <ScrollReveal delay={80}>
           <h2

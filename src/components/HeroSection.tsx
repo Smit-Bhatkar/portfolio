@@ -161,7 +161,7 @@ export default function HeroSection() {
             lineHeight: 1.7,
           }}
         >
-          3rd year CSE (AI/ML) @ GSFC University.
+          4th year CSE (AI/ML) @ GSFC University.
           <br />I engineer intelligent systems and ship real products.
         </p>
 
